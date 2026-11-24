@@ -1,0 +1,22 @@
+name: mexico-city-subsidence
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - rasterio
+  - pyproj
+  - pytorch
+  - pyyaml
+  - jupyterlab
+  - snaphu
+  - pip
+  - pip:
+      - pygeofetch>=2.7.2
+      - asf_search
+      - hyp3_sdk
+      - -e /path/to/PhysInSAR[realdata]  # edit: your local clone

@@ -1,0 +1,8 @@
+# Local settings for mexico-city-subsidence. Copy to config.yaml and edit; config.yaml is ignored by git.
+# Every key is optional: a key that is absent (or commented out) keeps the notebook's default.
+# Paths may be absolute or relative to the notebook's folder.
+
+GNSS_CSV: null  # e.g. Path("data/mexico_city/gnss_velocities.csv")
+RUN_SENSITIVITY: false
+DATA_DIR: "data/mexico_city"
+# S1_IFG_DIR: ...  # default: DATA_DIR / "ifg_s1_part7" | pygeofetch part 7: TOPS deramp, burst-exact mapping, ESD field, k = 0
